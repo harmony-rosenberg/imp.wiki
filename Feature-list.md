@@ -18,6 +18,8 @@
 * Users will be able to delete tracks
 
 ### Collections
+* Users will be able to view their own collections
+* Users will be able to view the collections of other accounts
 * Users will be able to add albums to public collections
 * Users will be able to edit and update which albums appear in their collections
 * Users will be able to delete albums off of their collections
