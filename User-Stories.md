@@ -4,16 +4,19 @@
 * As a user I want to create an album
 * So that I can populate it with tracks
 * I must be a signed in user to do this
+* By clicking create album it will navigate to a form to fill in album information and upload tracks
 
 ## Updating an album
 * As a user I want to edit albums I've made previously
 * So that I can replace tracks which have been remastered or I've decided to remove
 * I must be a signed in user and owner of the album to do this
+* By clicking edit album it will navigate to the same form as the create with all previous inputs displayed for updating
 
 ## Deleting an album
 * As a user I want to delete albums I've made previously
 * So that I can take down material I no longer wish to share with the public
 * I must be a signed in user and owner of the album to do this
+* By clicking delete album a modal will appear to delete or cancel
 
 # Comments
 
@@ -21,6 +24,7 @@
 * As a user I want to be able to leave comments albums, including my own
 * So that I can share my thoughts about this album or share additional information about my own as a stylistic choice
 * I must be a signed in user to do this
+* By clicking create a comment a modal will appear to leave the comment
 
 ## Updating a comment
 * As a user I want to be able to edit comments I've made previously
